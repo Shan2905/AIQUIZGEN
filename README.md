@@ -14,6 +14,7 @@ Transform Wikipedia articles into engaging educational quizzes using AI. This fu
 * 🔄 **Caching**: Prevents duplicate quiz generation for the same URL
 
 ---
+DEMO VIDEO [ https://drive.google.com/file/d/1et8BBZl8nzfLxF5JSMPpLD3-mB7BWx0r/view?usp=sharing ]
 
 ## 🛠️ Tech Stack
 
