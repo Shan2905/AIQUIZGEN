@@ -275,16 +275,5 @@ Get a specific quiz by ID.
 
 MIT License - Feel free to use for educational purposes.
 
-## Demo Video
-
-[Insert Loom video link here]
-
-## Live Links
-
-- **Frontend**: [Vercel deployment URL]
-- **Backend API**: [Render deployment URL]
-- **GitHub Repository**: [Your repo link]
-
----
 
 Built with ❤️ for DeepKlarity Assignment
